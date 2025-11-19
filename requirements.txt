@@ -1,0 +1,17 @@
+# streamlit
+# google-generativeai
+# speech-recognition
+# gtts
+# python-dotenv
+# io
+# pydub
+# pyaudio
+# pyttsx3
+
+streamlit
+google-generativeai
+speechrecognition
+gtts
+pyaudio
+pydub
+python-dotenv
